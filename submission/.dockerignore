@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!requirements-inference.txt
+!run.py
+!src/
+!src/archive_model.py
+!src/archive_specialist.py
+!src/archive_robust.py
+!analysis/
+!analysis/archive_model.joblib
